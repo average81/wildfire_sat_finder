@@ -12,6 +12,8 @@ import base64
 from detector.detector import obj_detector
 from repository.repository import *
 
+import utils.transport
+import utils.session
 app = FastAPI()
 templates = Jinja2Templates(directory="app/templates")
 
