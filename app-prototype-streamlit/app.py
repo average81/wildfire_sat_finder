@@ -20,6 +20,8 @@ from sentinelhub import (
 from typing import Any, Dict, Tuple, Union
 from inference_sdk import InferenceHTTPClient
 
+import utils.transport
+import utils.session
 # Константы для приложения
 NASA_API_URL = "https://api.nasa.gov/planetary/earth/imagery"
 ROBOFLOW_MODEL_ID = "wildfire-tksrf/2"
